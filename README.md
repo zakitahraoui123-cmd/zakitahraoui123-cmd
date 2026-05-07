@@ -1,6 +1,9 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+I’m Zakaria, a Full Stack MERN developer based in Osaka, Japan 🇯🇵. I enjoy building web applications that are simple, fast, and practical, and I like turning ideas into real working products.
 
+I’m someone who is always learning, improving my skills, and exploring new technologies in web development and software engineering.
+
+I like solving problems, building systems from scratch, and understanding how things work behind the scenes.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/zakaria-tahraoui-72b734251/) 
